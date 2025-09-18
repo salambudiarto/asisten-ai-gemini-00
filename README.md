@@ -1,4 +1,5 @@
 # Asisten AI Gemini
+[🌐 Demo / Show , Klik Ini Ya Guys ](https://ch-bt-01.arto.biz.id/)
 
 Aplikasi web modern yang terintegrasi dengan Google Gemini AI untuk berbagai kebutuhan AI seperti chat teks, analisis gambar, dokumen PDF, dan file audio.
 
